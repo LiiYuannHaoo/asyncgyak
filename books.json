@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Dűne",
+    "read": true,
+    "pages": 688
+  },
+  {
+    "title": "A kis herceg",
+    "read": true,
+    "pages": 96
+  },
+  {
+    "title": "1984",
+    "read": false,
+    "pages": 328
+  },
+  {
+    "title": "Projekt Üdvözlő",
+    "read": false,
+    "pages": 476
+  },
+  {
+    "title": "A hobbit",
+    "read": true,
+    "pages": 310
+  },
+  {
+    "title": "Száz év magány",
+    "read": false,
+    "pages": 417
+  }
+]
